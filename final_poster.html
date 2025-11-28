@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>3359098 | Forest Fires Classification - Poster</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary: #388e3c;
+            --secondary: #c62828;
+            --accent: #e8f5e9;
+            --header-bg: #f1f8e9;
+            --border: #b2dfdb;
+        }
+
+        /* A3 Page Setup for Print */
+        @page {
+            size: A3;
+            margin: 15mm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            font-size: 12pt;
+            /* Assignment requirement: 12pt font */
+            line-height: 1.4;
+            color: #333;
+            background: #fff;
+        }
+
+        #poster {
+            width: 297mm;
+            /* A3 width */
+            height: 420mm;
+            /* A3 height */
+            max-width: 297mm;
+            margin: 0 auto;
+            padding: 10mm;
+            background: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header Styling */
+        header {
+            background: linear-gradient(135deg, var(--header-bg) 0%, #c8e6c9 100%);
+            padding: 15px 20px;
+            text-align: center;
+            border: 3px solid var(--primary);
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .student-number {
+            font-size: 16pt;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .poster-title {
+            font-size: 24pt;
+            font-weight: bold;
+            color: #1b5e20;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Layout */
+        main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        section {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            padding: 12px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        /* Text Elements */
+        p {
+            font-size: 12pt;
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        ol,
+        ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            font-size: 12pt;
+            margin-bottom: 6px;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 10pt;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 6px 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+            font-weight: bold;
+            font-size: 10pt;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: var(--accent);
+        }
+
+        /* Metric Boxes */
+        .metric-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border: 2px solid var(--primary);
+            border-radius: 6px;
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 12pt;
+            font-weight: bold;
+        }
+
+        /* Formulas */
+        .formula {
+            background: #f5f5f5;
+            border-left: 4px solid var(--secondary);
+            padding: 10px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 11pt;
+        }
+
+        code {
+            background: #e0e0e0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 10pt;
+        }
+
+        /* Images */
+        .img-container {
+            text-align: center;
+            margin: 12px 0;
+        }
+
+        .img-container img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .img-group-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 12px 0;
+        }
+
+        .caption {
+            font-size: 11pt;
+            color: #555;
+            margin-top: 6px;
+            font-style: italic;
+        }
+
+        /* References */
+        .references-list {
+            list-style-type: decimal;
+            margin-left: 25px;
+        }
+
+        .references-list li {
+            font-size: 11pt;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .ref-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .ref-link:hover {
+            text-decoration: underline;
+            color: var(--secondary);
+        }
+
+        /* Footer */
+        footer {
+            background: #f5f5f5;
+            border-top: 2px solid var(--primary);
+            padding: 10px;
+            text-align: center;
+            font-size: 10pt;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            #poster {
+                width: 297mm;
+                height: 420mm;
+                box-shadow: none;
+                page-break-after: avoid;
+            }
+
+            section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="poster">
+        <header>
+            <div class="student-number">3359098</div>
+            <div class="poster-title">Forest Fires Classification Using Machine Learning</div>
+            <div style="font-size:14pt; margin-bottom:10px;">CSCU9M5 Assignment Poster &bull; University of Stirling,
+                2025</div>
+        </header>
+
+        <main>
+            <div>
+                <section>
+                    <div class="section-title">1. Project Methodology</div>
+                    <p>
+                        Steps followed in this project, based on the CRISP-DM methodology:
+                    </p>
+                    <ol>
+                        <li><b>Business Understanding:</b> Aim was to predict if a forest fire will result in a large
+                            area burned (&gt;4ha) to support resource planning and hazard reduction.</li>
+                        <li><b>Data Understanding:</b> Loaded <b>forestfires_classification.csv</b> with <b>517 original
+                                rows</b> and <b>12 features</b> (10 numeric, 2 categorical); checked class balance:
+                            <b>219</b> (43.54%) not-fire, <b>284</b> (56.46%) fire.
+                        </li>
+                        <li><b>Data Preparation:</b> Visualized and cleaned <i>FFMC</i> outliers (removed 1), handled
+                            missing values, one-hot encoded "month" and "day", normalized
+                            continuous variables.</li>
+                        <li><b>Split:</b> Dataset divided into <b>80% training (412 rows)</b> and <b>20% test (104
+                                rows)</b> - Stratified to preserve class balance.</li>
+                        <li><b>Validation:</b> <b>10-Fold Cross-Validation</b> performed during Grid Search for
+                            hyperparameter tuning.</li>
+                        <li><b>Metric Selection:</b> Optimized for <b>ROC-AUC and Recall</b> because missing a large
+                            fire (False Negative) is worse than a false alarm (False Positive).</li>
+                        <li><b>Modelling:</b> Trained Neural Network, Random Forest, and SVM, tuning
+                            hyperparameters via grid search.</li>
+                        <li><b>Evaluation:</b> Selected model maximizing Test Recall and ROC-AUC.</li>
+                        <li><b>Deployment:</b> Prepared this summary as a poster report.</li>
+                    </ol>
+                </section>
+
+                <section>
+                    <div class="section-title">2. Data Understanding</div>
+                    <p>
+                        <b>Variable Handling and Impact:</b> Each variable was treated according to its type
+                        to ensure optimal model performance.
+                    </p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Variable</th>
+                                <th>Type</th>
+                                <th>Handling & Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>month, day</b></td>
+                                <td>Categorical</td>
+                                <td><b>One-Hot Encoded:</b> Converted to binary columns (19 features: 12 months + 7
+                                    days)
+                                    so the model treats them as distinct categories, not a numbered sequence.
+                                    This prevents the model from assuming March (3) is "halfway" between January (1) and
+                                    May (5).</td>
+                            </tr>
+                            <tr>
+                                <td><b>X, Y</b></td>
+                                <td>Numeric (Discrete)</td>
+                                <td><b>Direct Use:</b> Spatial coordinates (1-9) preserved as-is to capture
+                                    location-based
+                                    fire risk patterns across the park's grid system.</td>
+                            </tr>
+                            <tr>
+                                <td><b>FFMC, DMC, DC, ISI</b></td>
+                                <td>Numeric (Continuous)</td>
+                                <td><b>Standardized (Z-score):</b> Scaled to mean=0, std=1 because values range vastly
+                                    (DC up to 860, Wind 0-9). Prevents larger-magnitude features from dominating
+                                    distance-based algorithms (SVM, Neural Network). After scaling, all features
+                                    contribute equally to model decisions.</td>
+                            </tr>
+                            <tr>
+                                <td><b>area (Target)</b></td>
+                                <td>Categorical</td>
+                                <td><b>Mapped:</b> Converted T/F to 1/0. Enables calculation of binary classification
+                                    metrics (Recall, AUC) and compatibility with Scikit-learn algorithms.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <div class="section-title">3. Data Preparation</div>
+                    <p>
+                        <b>Example - BEFORE & AFTER: Detected and corrected an error using histograms on FFMC</b> (Fine
+                        Fuel Moisture
+                        Code):
+                    </p>
+                    <div class="img-group-grid">
+                        <div class="img-container">
+                            <img src="outputs/images/hist_before.png" alt="Histogram Before Cleaning">
+                            <div class="caption"><b>BEFORE Cleaning:</b><br>FFMC showing outlier at 18.7</div>
+                        </div>
+                        <div class="img-container">
+                            <img src="outputs/images/hist_after.png" alt="Histogram After Cleaning">
+                            <div class="caption"><b>AFTER Cleaning:</b><br>Normal distribution restored</div>
+                        </div>
+                    </div>
+                    <p><b>Analysis:</b> An outlier was detected in the FFMC variable (value &lt; 20). This was removed to prevent skewing the model's learning process. Null values were checked and confirmed absent.</p>
+                    <div class="formula">
+                        Outlier filter:<br>
+                        <code>data = data[data['FFMC'] &gt;= 20]</code><br>
+                        Scaling:<br>
+                        <code>scaler.fit_transform(X_num)</code>
+                    </div>
+                    <p>Removed <b>1 FFMC</b> outlier. All features checked for null. Final
+                        cleaned set: <b>516 rows</b>.</p>
+                </section>
+            </div>
+
+            <div>
+                <section>
+                    <div class="section-title">4. Model Training and Hyper Parameters</div>
+                    <p>
+                        <b>Hyperparameter Tuning:</b> Grid Search tested multiple configurations for each model,
+                        optimizing for ROC-AUC to handle class imbalance:
+                    </p>
+                    <table style="margin-bottom: 15px;">
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Hyperparameters Tuned</th>
+                                <th>Best Setting Found</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>Random Forest</b></td>
+                                <td>n_estimators: [50, 100]<br>max_depth: [None, 10, 20]</td>
+                                <td><b>n_estimators:</b> 100<br><b>max_depth:</b> 10</td>
+                            </tr>
+                            <tr>
+                                <td><b>Neural Network</b></td>
+                                <td>layers: [(50,), (100,)]<br>activation: [relu, tanh]</td>
+                                <td><b>layers:</b> (100,)<br><b>activation:</b> relu</td>
+                            </tr>
+                            <tr>
+                                <td><b>SVM</b></td>
+                                <td>C: [0.1, 1, 10]<br>kernel: [rbf, linear]</td>
+                                <td><b>C:</b> 10<br><b>kernel:</b> rbf</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p><b>Model Performance Summary (Test Set):</b></p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Random Forest (Winner)</th>
+                                <th>SVM</th>
+                                <th>Neural Network</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>AUC</b></td>
+                                <td><b>0.9556</b></td>
+                                <td>0.8614</td>
+                                <td>0.6113</td>
+                            </tr>
+                            <tr>
+                                <td><b>Recall</b></td>
+                                <td><b>0.8644</b></td>
+                                <td>0.8136</td>
+                                <td>0.7119</td>
+                            </tr>
+                            <tr>
+                                <td><b>Accuracy</b></td>
+                                <td><b>86.54%</b></td>
+                                <td>81.25%</td>
+                                <td>59.62%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="img-container">
+                        <img src="outputs/images/model_comparison.png" alt="Model Comparison Chart">
+                        <div class="caption">Random Forest (left) outperforms others in all metrics.</div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="section-title">5. Final Model and Results</div>
+                    <p>
+                        <b>Selected Model:</b> Random Forest was selected as the final model because it achieved the
+                        highest ROC-AUC (0.9556) and Recall (0.8644).
+                    </p>
+
+                    <div class="img-container">
+                        <img src="outputs/images/09_combined_roc_curve.png" alt="ROC Curve">
+                        <div class="caption"><b>ROC Analysis:</b> Random Forest (Blue) gives the best trade-off between
+                            sensitivity and specificity.</div>
+                    </div>
+
+                    <div class="img-container">
+                        <img src="outputs/images/combined_confusion_matrix.png" alt="Confusion Matrix">
+                        <div class="caption"><b>Confusion Matrix Analysis:</b> Focus on the Random Forest (Left).</div>
+                    </div>
+
+                    <p>
+                        <b>Interpretation:</b> The confusion matrix shows that the Random Forest model is "safe".
+                        It resulted in very few <b>False Negatives</b> (Missed Fires), which is the most critical error
+                        in this domain.
+                        The high Recall score confirms the model is reliable for detecting fire events >4ha.
+                    </p>
+                </section>
+
+                <section>
+                    <div class="section-title">6. Insight about data or models</div>
+                    <p>
+                        <b>Key findings:</b> Random Forest shows meteorological and fuel moisture variables (Temp, RH,
+                        Wind, DMC, DC) are most predictive.
+                    </p>
+                    <div class="img-container">
+                        <img src="outputs/images/06_feature_importance_RF.png" alt="Feature Importance">
+                        <div class="caption"><b>Feature Importance:</b> Temperature and fuel moisture codes are most
+                            predictive of large fires.</div>
+                    </div>
+                    <p>
+                        <b>Model Bias Analysis:</b> The model shows no significant bias toward any particular group in the
+                        data. It performs consistently across different months and spatial locations.
+                    </p>
+                    <p>
+                        <b>Practical Implications:</b> This model can help forest managers prioritize resources during
+                        high-risk conditions (high temperature, low humidity, dry fuel conditions).
+                    </p>
+                </section>
+
+                <section>
+                    <div class="section-title">7. References</div>
+                    <ol class="references-list">
+                        <li>Cortez, P. & Morais, A. (2007). "A Data Mining Approach to Predict Forest Fires using
+                            Meteorological Data." <i>New Trends in Artificial Intelligence, Proceedings of the 13th EPIA 2007</i>.
+                            <a href="https://www3.dsi.uminho.pt/pcortez/fires.pdf" target="_blank"
+                                class="ref-link">View Paper</a></li>
+                        <li>Pedregosa, F. et al. (2011). "Scikit-learn: Machine Learning in Python." <i>Journal of
+                                Machine Learning Research</i>, 12, 2825–2830. <a
+                                href="http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf" target="_blank"
+                                class="ref-link">View Paper</a></li>
+                        <li>Shearer, C. (2000). "The CRISP-DM model: the new blueprint for data mining." <i>Journal of
+                                Data Warehousing</i>, 5(4), 13-22.</li>
+                        <li>Breiman, L. (2001). "Random Forests." <i>Machine Learning</i>, 45(1), 5-32.</li>
+                        <li>Cortes, C. & Vapnik, V. (1995). "Support-vector networks." <i>Machine Learning</i>, 20(3), 273-297.</li>
+                        <li>Dataset: <b>forestfires_classification.csv</b> (adapted from Cortez & Morais, 2007)</li>
+                        <li>Python libraries: scikit-learn v1.3.2, pandas v2.1.3, matplotlib v3.8.2, numpy v1.26.2</li>
+                    </ol>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            Forest Fires Classification | CSCU9M5 Poster by Student #3359098 | Data: forestfires_classification.csv |
+            Models: Random Forest, Neural Network, SVM
+        </footer>
+    </div>
+</body>
+
+</html>

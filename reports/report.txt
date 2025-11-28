@@ -1,0 +1,41 @@
+Forest Fires Classification Project Report
+========================================
+
+1. Data Cleaning
+Original Rows: 517
+Removed Outliers: 1
+Removed Duplicates: 13
+Final Rows: 503
+
+2. Modelling Results
+Model: Logistic Regression
+Best Params: {'classifier__C': 10, 'classifier__solver': 'lbfgs'}
+Best CV Score: 0.6667
+Test Score: 0.7426
+------------------------------
+Model: Random Forest
+Best Params: {'classifier__max_depth': 10, 'classifier__min_samples_split': 2, 'classifier__n_estimators': 50}
+Best CV Score: 0.8633
+Test Score: 0.8911
+------------------------------
+Model: SVM
+Best Params: {'classifier__C': 10, 'classifier__gamma': 'scale', 'classifier__kernel': 'rbf'}
+Best CV Score: 0.7464
+Test Score: 0.8020
+------------------------------
+
+3. Final Model Selection: Random Forest
+Test Accuracy: 0.8911
+Confusion Matrix:
+[[37  7]
+ [ 4 53]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.84      0.87        44
+           1       0.88      0.93      0.91        57
+
+    accuracy                           0.89       101
+   macro avg       0.89      0.89      0.89       101
+weighted avg       0.89      0.89      0.89       101
+

@@ -1,0 +1,240 @@
+====================================================================================================
+POWERPOINT TEMPLATE STRUCTURE
+====================================================================================================
+
+Total Slides: 2
+
+
+====================================================================================================
+SLIDE 1
+====================================================================================================
+Layout: Title Slide
+Total Shapes: 9
+
+
+--- Shape 1 ---
+Type: TABLE (19)
+[TABLE]: 4 rows x 2 columns
+
+Table Content:
+  Row 1: 2. Project Methodology
+List the steps you took to carry out the project
+Include train/validate/test split and model selection
+This list should cover ALL the steps in the process
+…
+…
+
+4. Data Preparation
+Show two histograms here. One should show the distribution of one variable before it has been cleaned. The other should show the distribution of the same variable after cleaning. Choose a variable that needs to be cleaned!! | 3 Variables/ Data Understanding 
+Say which variables you used in your model, and whether you treated then as numeric or categorical. Explain the impact your choices will have on the models you build. You can use a table:
+  Row 2: 5. Model Training and Hyper Parameters
+A table showing the different models and hyper parameters you trained, along with the correct metric for each; Add a sentence on how you chose the hyper parameter values. Make sure you name the metric correctly. | Model Hyper Parameters
+  Row 3: 6. Final Model and Results
+Say how you chose the final model to test, and how you trained that model.
+
+Put the confusion matrix here
+
+
+
+
+
+
+
+
+
+Explain what the confusion matrix tells us. | 7. Insight about data or models gained
+
+For example, did you learn anything about specific features that drive the model? Is the model biased towards particular groups in the data? Is the model you've chosen good for helping us to understand why particular predictions are made?
+  Row 4:  | 
+
+--- Shape 2 ---
+Type: TEXT_BOX (17)
+[TEXT]: 8. References
+[1] If you reference any papers or websites, list them here
+
+
+--- Shape 3 ---
+Type: TABLE (19)
+[TABLE]: 5 rows x 3 columns
+
+Table Content:
+  Row 1: Model | Hyper Parameters | Validation Metric
+  Row 2: Model 1 | Hyper parameter list | A%
+  Row 3: Model 2 | Hyper parameter list | B%
+  Row 4: Model 3 | Hyper parameter list | C%
+  Row 5: Model 4 …. | Hyper parameter list | D%
+
+--- Shape 4 ---
+Type: TABLE (19)
+[TABLE]: 3 rows x 3 columns
+
+Table Content:
+  Row 1: Actual / Predicted | Good | Bad
+  Row 2: Good | 220 | 25
+  Row 3: Bad | 32 | 195
+
+--- Shape 5 ---
+Type: TEXT_BOX (17)
+[TEXT]: Look at the assignment sheet, you will see there are 8 requirements listed. This template uses the same 8 numbers to show how you might present your work.
+You might choose a different layout – that is fine. You may find you need more space in one section and less in another. This is just an example, you should choose your own layout, to suit your results. Obviously, you should remove these instructions!
+CSCU9M5 Assignment 1. Student Number xxxxxx
+
+--- Shape 6 ---
+Type: TABLE (19)
+[TABLE]: 3 rows x 2 columns
+
+Table Content:
+  Row 1: Variable | Type
+  Row 2: Variable 1 | Numeric
+  Row 3: Variable 2 | Categorical
+
+--- Shape 7 ---
+Type: AUTO_SHAPE (1)
+[TEXT]: Before Cleaning
+
+--- Shape 8 ---
+Type: AUTO_SHAPE (1)
+[TEXT]: After Cleaning
+
+--- Shape 9 ---
+Type: TEXT_BOX (17)
+[TEXT]: Explain here how you chose the hyper parameter settings to explore and how you ran your experiments.
+
+====================================================================================================
+SLIDE 2
+====================================================================================================
+Layout: Title Slide
+Total Shapes: 15
+
+
+--- Shape 1 ---
+Type: TEXT_BOX (17)
+[TEXT]: 5. Model Training and Hyper Parameters
+A table showing the different models and hyper parameters you trained, along with the correct metric for each; Add a sentence on how you chose the hyper parameter values. Make sure you name the metric correctly.
+
+
+
+
+
+
+
+
+
+--- Shape 2 ---
+Type: TEXT_BOX (17)
+[TEXT]: 6. Final Model and Results
+Say how you chose the final model to test, and how you trained that model.
+Put the confusion matrix here
+
+
+
+
+
+
+
+
+--- Shape 3 ---
+Type: TEXT_BOX (17)
+[TEXT]: 8. References
+[1] If you reference any papers or websites, list them here
+
+--- Shape 4 ---
+Type: TABLE (19)
+[TABLE]: 5 rows x 3 columns
+
+Table Content:
+  Row 1: Model | Hyper Parameters | Validation Metric
+  Row 2: Model 1 | Hyper parameter list | A%
+  Row 3: Model 2 | Hyper parameter list | B%
+  Row 4: Model 3 | Hyper parameter list | C%
+  Row 5: Model 4 …. | Hyper parameter list | D%
+
+--- Shape 5 ---
+Type: TABLE (19)
+[TABLE]: 3 rows x 3 columns
+
+Table Content:
+  Row 1: Actual / Predicted | Good | Bad
+  Row 2: Good | X | X
+  Row 3: Bad | X | X
+
+--- Shape 6 ---
+Type: TEXT_BOX (17)
+[TEXT]: Look at the assignment sheet, you will see there are 8 requirements listed. This template uses the same 8 numbers to show how you might present your work.
+You might choose a different layout – that is fine. You may find you need more space in one section and less in another. This is just an example, you should choose your own layout, to suit your results. Obviously, you should remove these instructions!
+CSCU9M5 Assignment 1. Student Number xxxxxx
+
+--- Shape 7 ---
+Type: TABLE (19)
+[TABLE]: 3 rows x 2 columns
+
+Table Content:
+  Row 1: Variable | Type
+  Row 2: Variable 1 | Numeric
+  Row 3: Variable 2 | Categorical
+
+--- Shape 8 ---
+Type: AUTO_SHAPE (1)
+[TEXT]: Before Cleaning
+
+--- Shape 9 ---
+Type: AUTO_SHAPE (1)
+[TEXT]: After Cleaning
+
+--- Shape 10 ---
+Type: TEXT_BOX (17)
+[TEXT]: Explain here how you chose the hyper parameter settings to explore and how you ran your experiments.
+
+--- Shape 11 ---
+Type: TEXT_BOX (17)
+[TEXT]: 2. Project Methodology
+List the steps you took to carry out the project
+Include train/validate/test split and model selection
+This list should cover ALL the steps in the process
+…
+…
+
+
+
+
+
+
+
+
+
+
+--- Shape 12 ---
+Type: TEXT_BOX (17)
+[TEXT]: 3 Variables/ Data Understanding 
+Say which variables you used in your model, and whether you treated then as numeric3 Variables
+Say which variables you used in your model, and whether you treated then as numeric or categorical. Explain the impact your choices will have on the models you build. You can use a table:
+ or categorical. Explain the impact your choices will have on the models you build. You can use a table:
+
+
+
+
+
+
+
+
+--- Shape 13 ---
+Type: TEXT_BOX (17)
+[TEXT]: 4. Data Preparation
+Show two histograms here. One should show the distribution of one
+variable before it has been cleaned. The other should show the
+distribution of the same variable after cleaning. Choose a variable
+that needs to be cleaned!!
+
+--- Shape 14 ---
+Type: TEXT_BOX (17)
+[TEXT]: Explain what the confusion matrix tells us.
+
+--- Shape 15 ---
+Type: TEXT_BOX (17)
+[TEXT]: 7. Insight about data or models gained
+
+For example, did you learn anything about specific features that drive the model? Is the model biased towards particular groups in the data? Is the model you've chosen good for helping us to understand why particular predictions are made?
+
+====================================================================================================
+EXTRACTION COMPLETE
+====================================================================================================

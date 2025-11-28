@@ -1,0 +1,1127 @@
+{
+    "graph_data": {
+        "outlier_counts": {
+            "X": 0,
+            "Y": 51,
+            "FFMC": 53,
+            "DMC": 17,
+            "DC": 8,
+            "ISI": 23,
+            "temp": 2,
+            "RH": 12,
+            "wind": 13,
+            "rain": 8
+        },
+        "correlation_matrix": {
+            "X": {
+                "X": 1.0,
+                "Y": 0.5395481711380373,
+                "FFMC": -0.02103927195447126,
+                "DMC": -0.04838417811002757,
+                "DC": -0.0859161229292237,
+                "ISI": 0.006209940733411746,
+                "temp": -0.05125826189682818,
+                "RH": 0.08522319351659569,
+                "wind": 0.01879781839180689,
+                "rain": 0.0653871676344612
+            },
+            "Y": {
+                "X": 0.5395481711380373,
+                "Y": 1.0,
+                "FFMC": -0.046307545544891346,
+                "DMC": 0.0077815611880294846,
+                "DC": -0.10117776738647877,
+                "ISI": -0.024487992245409478,
+                "temp": -0.02410308397864113,
+                "RH": 0.06222073101148411,
+                "wind": -0.020340851659222517,
+                "rain": 0.03323410316780374
+            },
+            "FFMC": {
+                "X": -0.02103927195447126,
+                "Y": -0.046307545544891346,
+                "FFMC": 1.0,
+                "DMC": 0.3826188000494305,
+                "DC": 0.33051179520454227,
+                "ISI": 0.5318049310435656,
+                "temp": 0.4315322591786204,
+                "RH": -0.30099541606173924,
+                "wind": -0.028484809230441114,
+                "rain": 0.05670153306263109
+            },
+            "DMC": {
+                "X": -0.04838417811002757,
+                "Y": 0.0077815611880294846,
+                "FFMC": 0.3826188000494305,
+                "DMC": 1.0,
+                "DC": 0.6821916119833165,
+                "ISI": 0.3051278348697829,
+                "temp": 0.46959384433603074,
+                "RH": 0.07379494110578093,
+                "wind": -0.10534225273531549,
+                "rain": 0.07478998218143804
+            },
+            "DC": {
+                "X": -0.0859161229292237,
+                "Y": -0.10117776738647877,
+                "FFMC": 0.33051179520454227,
+                "DMC": 0.6821916119833165,
+                "DC": 1.0,
+                "ISI": 0.2291541690881879,
+                "temp": 0.49620805310522914,
+                "RH": -0.039191647189483134,
+                "wind": -0.20346569092971806,
+                "rain": 0.035860861980096206
+            },
+            "ISI": {
+                "X": 0.006209940733411746,
+                "Y": -0.024487992245409478,
+                "FFMC": 0.5318049310435656,
+                "DMC": 0.3051278348697829,
+                "DC": 0.2291541690881879,
+                "ISI": 1.0,
+                "temp": 0.39428710420800545,
+                "RH": -0.13251717724923423,
+                "wind": 0.10682588792335047,
+                "rain": 0.0676681899258269
+            },
+            "temp": {
+                "X": -0.05125826189682818,
+                "Y": -0.02410308397864113,
+                "FFMC": 0.4315322591786204,
+                "DMC": 0.46959384433603074,
+                "DC": 0.49620805310522914,
+                "ISI": 0.39428710420800545,
+                "temp": 1.0,
+                "RH": -0.5273903386376699,
+                "wind": -0.22711622037066956,
+                "rain": 0.06949054662170344
+            },
+            "RH": {
+                "X": 0.08522319351659569,
+                "Y": 0.06222073101148411,
+                "FFMC": -0.30099541606173924,
+                "DMC": 0.07379494110578093,
+                "DC": -0.039191647189483134,
+                "ISI": -0.13251717724923423,
+                "temp": -0.5273903386376699,
+                "RH": 1.0,
+                "wind": 0.06941006715607258,
+                "rain": 0.0997512233431448
+            },
+            "wind": {
+                "X": 0.01879781839180689,
+                "Y": -0.020340851659222517,
+                "FFMC": -0.028484809230441114,
+                "DMC": -0.10534225273531549,
+                "DC": -0.20346569092971806,
+                "ISI": 0.10682588792335047,
+                "temp": -0.22711622037066956,
+                "RH": 0.06941006715607258,
+                "wind": 1.0,
+                "rain": 0.061118880202176866
+            },
+            "rain": {
+                "X": 0.0653871676344612,
+                "Y": 0.03323410316780374,
+                "FFMC": 0.05670153306263109,
+                "DMC": 0.07478998218143804,
+                "DC": 0.035860861980096206,
+                "ISI": 0.0676681899258269,
+                "temp": 0.06949054662170344,
+                "RH": 0.0997512233431448,
+                "wind": 0.061118880202176866,
+                "rain": 1.0
+            }
+        },
+        "ffmc_cleaning": {
+            "rows_removed": 1,
+            "final_count": 516,
+            "ffmc_before_stats": {
+                "count": 517.0,
+                "mean": 90.64468085106384,
+                "std": 5.520110848851269,
+                "min": 18.7,
+                "25%": 90.2,
+                "50%": 91.6,
+                "75%": 92.9,
+                "max": 96.2
+            },
+            "ffmc_after_stats": {
+                "count": 516.0,
+                "mean": 90.78410852713178,
+                "std": 4.523356793296449,
+                "min": 50.4,
+                "25%": 90.2,
+                "50%": 91.6,
+                "75%": 92.9,
+                "max": 96.2
+            }
+        },
+        "feature_importance": [
+            {
+                "feature": "DC",
+                "importance": 0.21726159386321503
+            },
+            {
+                "feature": "DMC",
+                "importance": 0.20581097934187093
+            },
+            {
+                "feature": "temp",
+                "importance": 0.09092765433981756
+            },
+            {
+                "feature": "FFMC",
+                "importance": 0.08169225283080614
+            },
+            {
+                "feature": "ISI",
+                "importance": 0.06693190060519431
+            },
+            {
+                "feature": "RH",
+                "importance": 0.0513511577960093
+            },
+            {
+                "feature": "wind",
+                "importance": 0.04216297378815354
+            },
+            {
+                "feature": "month_mar",
+                "importance": 0.03724621646873703
+            },
+            {
+                "feature": "Y",
+                "importance": 0.033240590368745056
+            },
+            {
+                "feature": "X",
+                "importance": 0.02741631754365414
+            },
+            {
+                "feature": "month_sep",
+                "importance": 0.022535181043336985
+            },
+            {
+                "feature": "month_jun",
+                "importance": 0.014480832046940447
+            },
+            {
+                "feature": "month_jul",
+                "importance": 0.0132476818564552
+            },
+            {
+                "feature": "day_thu",
+                "importance": 0.013124976415329476
+            },
+            {
+                "feature": "month_aug",
+                "importance": 0.01294221642200108
+            },
+            {
+                "feature": "month_oct",
+                "importance": 0.010271746906101487
+            },
+            {
+                "feature": "day_sat",
+                "importance": 0.008941133851053964
+            },
+            {
+                "feature": "day_fri",
+                "importance": 0.008181647127550186
+            },
+            {
+                "feature": "day_sun",
+                "importance": 0.007913651482643946
+            },
+            {
+                "feature": "day_wed",
+                "importance": 0.006951210491160638
+            },
+            {
+                "feature": "month_dec",
+                "importance": 0.006436030980482534
+            },
+            {
+                "feature": "day_tue",
+                "importance": 0.005174474833232187
+            },
+            {
+                "feature": "day_mon",
+                "importance": 0.005074261225227795
+            },
+            {
+                "feature": "month_feb",
+                "importance": 0.003998519305672385
+            },
+            {
+                "feature": "month_may",
+                "importance": 0.002383097724224407
+            },
+            {
+                "feature": "month_apr",
+                "importance": 0.00236882726557585
+            },
+            {
+                "feature": "month_jan",
+                "importance": 0.0008207708398512208
+            },
+            {
+                "feature": "rain",
+                "importance": 0.0006990290392886617
+            },
+            {
+                "feature": "month_nov",
+                "importance": 0.0004130741976683154
+            }
+        ],
+        "roc_curves": {
+            "Random Forest": {
+                "fpr": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.022222222222222223,
+                    0.022222222222222223,
+                    0.044444444444444446,
+                    0.044444444444444446,
+                    0.06666666666666667,
+                    0.06666666666666667,
+                    0.08888888888888889,
+                    0.13333333333333333,
+                    0.13333333333333333,
+                    0.2,
+                    0.2,
+                    0.2222222222222222,
+                    0.2222222222222222,
+                    0.4222222222222222,
+                    0.4222222222222222,
+                    0.4888888888888889,
+                    0.5333333333333333,
+                    0.8666666666666667,
+                    0.9111111111111111,
+                    0.9555555555555556,
+                    1.0
+                ],
+                "tpr": [
+                    0.0,
+                    0.06779661016949153,
+                    0.0847457627118644,
+                    0.15254237288135594,
+                    0.1694915254237288,
+                    0.2033898305084746,
+                    0.2542372881355932,
+                    0.288135593220339,
+                    0.4406779661016949,
+                    0.4745762711864407,
+                    0.711864406779661,
+                    0.711864406779661,
+                    0.7796610169491526,
+                    0.7796610169491526,
+                    0.8135593220338984,
+                    0.8135593220338984,
+                    0.847457627118644,
+                    0.864406779661017,
+                    0.864406779661017,
+                    0.9322033898305084,
+                    0.9322033898305084,
+                    0.9491525423728814,
+                    0.9491525423728814,
+                    0.9661016949152542,
+                    0.9661016949152542,
+                    0.9830508474576272,
+                    0.9830508474576272,
+                    0.9830508474576272,
+                    0.9830508474576272,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "auc": 0.9549905838041431
+            },
+            "Neural Network": {
+                "fpr": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.022222222222222223,
+                    0.022222222222222223,
+                    0.06666666666666667,
+                    0.06666666666666667,
+                    0.1111111111111111,
+                    0.1111111111111111,
+                    0.17777777777777778,
+                    0.17777777777777778,
+                    0.2,
+                    0.2,
+                    0.24444444444444444,
+                    0.24444444444444444,
+                    0.28888888888888886,
+                    0.28888888888888886,
+                    0.4,
+                    0.4,
+                    0.4222222222222222,
+                    0.4222222222222222,
+                    0.4444444444444444,
+                    0.4444444444444444,
+                    0.4666666666666667,
+                    0.4666666666666667,
+                    0.4888888888888889,
+                    0.4888888888888889,
+                    0.5777777777777777,
+                    0.5777777777777777,
+                    0.6222222222222222,
+                    0.6222222222222222,
+                    0.6444444444444445,
+                    0.6444444444444445,
+                    0.6888888888888889,
+                    0.6888888888888889,
+                    0.7111111111111111,
+                    0.7111111111111111,
+                    0.8,
+                    0.8,
+                    0.8222222222222222,
+                    0.8222222222222222,
+                    1.0
+                ],
+                "tpr": [
+                    0.0,
+                    0.01694915254237288,
+                    0.3559322033898305,
+                    0.3559322033898305,
+                    0.4067796610169492,
+                    0.4067796610169492,
+                    0.4406779661016949,
+                    0.4406779661016949,
+                    0.4745762711864407,
+                    0.4745762711864407,
+                    0.5423728813559322,
+                    0.5423728813559322,
+                    0.576271186440678,
+                    0.576271186440678,
+                    0.5932203389830508,
+                    0.5932203389830508,
+                    0.6101694915254238,
+                    0.6101694915254238,
+                    0.6610169491525424,
+                    0.6610169491525424,
+                    0.6779661016949152,
+                    0.6779661016949152,
+                    0.7457627118644068,
+                    0.7457627118644068,
+                    0.7627118644067796,
+                    0.7627118644067796,
+                    0.7796610169491526,
+                    0.7796610169491526,
+                    0.7966101694915254,
+                    0.7966101694915254,
+                    0.8305084745762712,
+                    0.8305084745762712,
+                    0.8983050847457628,
+                    0.8983050847457628,
+                    0.9322033898305084,
+                    0.9322033898305084,
+                    0.9661016949152542,
+                    0.9661016949152542,
+                    0.9830508474576272,
+                    0.9830508474576272,
+                    1.0,
+                    1.0
+                ],
+                "auc": 0.7416195856873823
+            },
+            "SVM": {
+                "fpr": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.022222222222222223,
+                    0.022222222222222223,
+                    0.044444444444444446,
+                    0.044444444444444446,
+                    0.06666666666666667,
+                    0.06666666666666667,
+                    0.13333333333333333,
+                    0.13333333333333333,
+                    0.17777777777777778,
+                    0.17777777777777778,
+                    0.24444444444444444,
+                    0.24444444444444444,
+                    0.3333333333333333,
+                    0.3333333333333333,
+                    0.4444444444444444,
+                    0.4444444444444444,
+                    0.4888888888888889,
+                    0.4888888888888889,
+                    0.6,
+                    0.6,
+                    0.6222222222222222,
+                    0.6222222222222222,
+                    0.6444444444444445,
+                    0.6444444444444445,
+                    0.7555555555555555,
+                    0.7555555555555555,
+                    0.9777777777777777,
+                    0.9777777777777777,
+                    1.0
+                ],
+                "tpr": [
+                    0.0,
+                    0.01694915254237288,
+                    0.3898305084745763,
+                    0.3898305084745763,
+                    0.5254237288135594,
+                    0.5254237288135594,
+                    0.5423728813559322,
+                    0.5423728813559322,
+                    0.6949152542372882,
+                    0.6949152542372882,
+                    0.7288135593220338,
+                    0.7288135593220338,
+                    0.8135593220338984,
+                    0.8135593220338984,
+                    0.8305084745762712,
+                    0.8305084745762712,
+                    0.864406779661017,
+                    0.864406779661017,
+                    0.8813559322033898,
+                    0.8813559322033898,
+                    0.8983050847457628,
+                    0.8983050847457628,
+                    0.9152542372881356,
+                    0.9152542372881356,
+                    0.9322033898305084,
+                    0.9322033898305084,
+                    0.9491525423728814,
+                    0.9491525423728814,
+                    0.9830508474576272,
+                    0.9830508474576272,
+                    1.0,
+                    1.0
+                ],
+                "auc": 0.8613935969868175
+            }
+        },
+        "confusion_matrices": {
+            "Random Forest": [
+                [
+                    39,
+                    6
+                ],
+                [
+                    6,
+                    53
+                ]
+            ],
+            "Neural Network": [
+                [
+                    25,
+                    20
+                ],
+                [
+                    15,
+                    44
+                ]
+            ],
+            "SVM": [
+                [
+                    36,
+                    9
+                ],
+                [
+                    11,
+                    48
+                ]
+            ]
+        },
+        "model_performance": {
+            "Random Forest": {
+                "accuracy": 0.8846153846153846,
+                "precision": 0.8983050847457628,
+                "recall": 0.8983050847457628,
+                "f1": 0.8983050847457628,
+                "auc": 0.9549905838041431,
+                "best_params": {
+                    "classifier__bootstrap": false,
+                    "classifier__max_depth": 30,
+                    "classifier__n_estimators": 1000
+                },
+                "confusion_matrix": [
+                    39,
+                    6,
+                    6,
+                    53
+                ]
+            },
+            "Neural Network": {
+                "accuracy": 0.6634615384615384,
+                "precision": 0.6875,
+                "recall": 0.7457627118644068,
+                "f1": 0.7154471544715447,
+                "auc": 0.7416195856873823,
+                "best_params": {
+                    "classifier__activation": "relu",
+                    "classifier__alpha": 0.0001,
+                    "classifier__hidden_layer_sizes": [
+                        256,
+                        128,
+                        64
+                    ],
+                    "classifier__solver": "adam"
+                },
+                "confusion_matrix": [
+                    25,
+                    20,
+                    15,
+                    44
+                ]
+            },
+            "SVM": {
+                "accuracy": 0.8076923076923077,
+                "precision": 0.8421052631578947,
+                "recall": 0.8135593220338984,
+                "f1": 0.8275862068965517,
+                "auc": 0.8613935969868175,
+                "best_params": {
+                    "classifier__C": 10.0,
+                    "classifier__gamma": "scale",
+                    "classifier__kernel": "rbf"
+                },
+                "confusion_matrix": [
+                    36,
+                    9,
+                    11,
+                    48
+                ]
+            }
+        },
+        "tuning_history": {
+            "Random Forest": [
+                {
+                    "rank": 1,
+                    "params": "{'bootstrap': False, 'max_depth': 30, 'n_estimators': 1000}",
+                    "description": "Config C: The Brute Force",
+                    "mean_test_score": 0.9582729468599034
+                },
+                {
+                    "rank": 2,
+                    "params": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_split': 2, 'n_estimators': 100}",
+                    "description": "Config A: The Balanced Generalist",
+                    "mean_test_score": 0.9493709742351047
+                },
+                {
+                    "rank": 3,
+                    "params": "{'max_depth': 15, 'max_features': 'log2', 'min_samples_leaf': 4, 'n_estimators': 300}",
+                    "description": "Config B: The Anti-Overfitter",
+                    "mean_test_score": 0.9280797101449275
+                }
+            ],
+            "Neural Network": [
+                {
+                    "rank": 1,
+                    "params": "{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (256, 128, 64), 'solver': 'adam'}",
+                    "description": "Config B: The Deep Learner",
+                    "mean_test_score": 0.786634460547504
+                },
+                {
+                    "rank": 2,
+                    "params": "{'activation': 'relu', 'hidden_layer_sizes': (100, 50), 'learning_rate_init': 0.001, 'solver': 'adam'}",
+                    "description": "Config A: The Modern Standard",
+                    "mean_test_score": 0.6789351851851851
+                },
+                {
+                    "rank": 3,
+                    "params": "{'activation': 'tanh', 'hidden_layer_sizes': (50,), 'learning_rate': 'adaptive', 'solver': 'sgd'}",
+                    "description": "Config C: The Careful Student",
+                    "mean_test_score": 0.561634460547504
+                }
+            ],
+            "SVM": [
+                {
+                    "rank": 1,
+                    "params": "{'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf'}",
+                    "description": "Config A: The Smooth Operator",
+                    "mean_test_score": 0.8840579710144926
+                },
+                {
+                    "rank": 2,
+                    "params": "{'C': 1000.0, 'gamma': 0.1, 'kernel': 'rbf'}",
+                    "description": "Config B: The Hard Liner",
+                    "mean_test_score": 0.8712359098228664
+                },
+                {
+                    "rank": 3,
+                    "params": "{'C': 0.1, 'kernel': 'linear'}",
+                    "description": "Config C: The Linear Separator",
+                    "mean_test_score": 0.7176831723027375
+                }
+            ]
+        },
+        "variable_metadata": [
+            {
+                "name": "area",
+                "type": "Categorical (Binary)",
+                "role": "Target",
+                "preprocessing": "Mapped T/F -> 1/0 (Binary Encoding)"
+            },
+            {
+                "name": "X",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "Y",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "FFMC",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "DMC",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "DC",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "ISI",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "temp",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "RH",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "wind",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "rain",
+                "type": "Numeric",
+                "role": "Feature",
+                "preprocessing": "StandardScaler (Z-Score Normalization)"
+            },
+            {
+                "name": "month",
+                "type": "Categorical",
+                "role": "Feature",
+                "preprocessing": "OneHotEncoder (Binary Vectors)"
+            },
+            {
+                "name": "day",
+                "type": "Categorical",
+                "role": "Feature",
+                "preprocessing": "OneHotEncoder (Binary Vectors)"
+            }
+        ]
+    },
+    "ffmc_cleaning": {
+        "rows_removed": 1,
+        "final_count": 516,
+        "ffmc_before_stats": {
+            "count": 517.0,
+            "mean": 90.64468085106384,
+            "std": 5.520110848851269,
+            "min": 18.7,
+            "25%": 90.2,
+            "50%": 91.6,
+            "75%": 92.9,
+            "max": 96.2
+        },
+        "ffmc_after_stats": {
+            "count": 516.0,
+            "mean": 90.78410852713178,
+            "std": 4.523356793296449,
+            "min": 50.4,
+            "25%": 90.2,
+            "50%": 91.6,
+            "75%": 92.9,
+            "max": 96.2
+        }
+    },
+    "model_performance": {
+        "Random Forest": {
+            "accuracy": 0.8846153846153846,
+            "precision": 0.8983050847457628,
+            "recall": 0.8983050847457628,
+            "f1": 0.8983050847457628,
+            "auc": 0.9549905838041431,
+            "best_params": {
+                "classifier__bootstrap": false,
+                "classifier__max_depth": 30,
+                "classifier__n_estimators": 1000
+            },
+            "confusion_matrix": [
+                39,
+                6,
+                6,
+                53
+            ]
+        },
+        "Neural Network": {
+            "accuracy": 0.6634615384615384,
+            "precision": 0.6875,
+            "recall": 0.7457627118644068,
+            "f1": 0.7154471544715447,
+            "auc": 0.7416195856873823,
+            "best_params": {
+                "classifier__activation": "relu",
+                "classifier__alpha": 0.0001,
+                "classifier__hidden_layer_sizes": [
+                    256,
+                    128,
+                    64
+                ],
+                "classifier__solver": "adam"
+            },
+            "confusion_matrix": [
+                25,
+                20,
+                15,
+                44
+            ]
+        },
+        "SVM": {
+            "accuracy": 0.8076923076923077,
+            "precision": 0.8421052631578947,
+            "recall": 0.8135593220338984,
+            "f1": 0.8275862068965517,
+            "auc": 0.8613935969868175,
+            "best_params": {
+                "classifier__C": 10.0,
+                "classifier__gamma": "scale",
+                "classifier__kernel": "rbf"
+            },
+            "confusion_matrix": [
+                36,
+                9,
+                11,
+                48
+            ]
+        }
+    },
+    "confusion_matrices": {
+        "Random Forest": [
+            [
+                39,
+                6
+            ],
+            [
+                6,
+                53
+            ]
+        ],
+        "Neural Network": [
+            [
+                25,
+                20
+            ],
+            [
+                15,
+                44
+            ]
+        ],
+        "SVM": [
+            [
+                36,
+                9
+            ],
+            [
+                11,
+                48
+            ]
+        ]
+    },
+    "feature_importance": [
+        {
+            "feature": "DC",
+            "importance": 0.21726159386321503
+        },
+        {
+            "feature": "DMC",
+            "importance": 0.20581097934187093
+        },
+        {
+            "feature": "temp",
+            "importance": 0.09092765433981756
+        },
+        {
+            "feature": "FFMC",
+            "importance": 0.08169225283080614
+        },
+        {
+            "feature": "ISI",
+            "importance": 0.06693190060519431
+        },
+        {
+            "feature": "RH",
+            "importance": 0.0513511577960093
+        },
+        {
+            "feature": "wind",
+            "importance": 0.04216297378815354
+        },
+        {
+            "feature": "month_mar",
+            "importance": 0.03724621646873703
+        },
+        {
+            "feature": "Y",
+            "importance": 0.033240590368745056
+        },
+        {
+            "feature": "X",
+            "importance": 0.02741631754365414
+        },
+        {
+            "feature": "month_sep",
+            "importance": 0.022535181043336985
+        },
+        {
+            "feature": "month_jun",
+            "importance": 0.014480832046940447
+        },
+        {
+            "feature": "month_jul",
+            "importance": 0.0132476818564552
+        },
+        {
+            "feature": "day_thu",
+            "importance": 0.013124976415329476
+        },
+        {
+            "feature": "month_aug",
+            "importance": 0.01294221642200108
+        },
+        {
+            "feature": "month_oct",
+            "importance": 0.010271746906101487
+        },
+        {
+            "feature": "day_sat",
+            "importance": 0.008941133851053964
+        },
+        {
+            "feature": "day_fri",
+            "importance": 0.008181647127550186
+        },
+        {
+            "feature": "day_sun",
+            "importance": 0.007913651482643946
+        },
+        {
+            "feature": "day_wed",
+            "importance": 0.006951210491160638
+        },
+        {
+            "feature": "month_dec",
+            "importance": 0.006436030980482534
+        },
+        {
+            "feature": "day_tue",
+            "importance": 0.005174474833232187
+        },
+        {
+            "feature": "day_mon",
+            "importance": 0.005074261225227795
+        },
+        {
+            "feature": "month_feb",
+            "importance": 0.003998519305672385
+        },
+        {
+            "feature": "month_may",
+            "importance": 0.002383097724224407
+        },
+        {
+            "feature": "month_apr",
+            "importance": 0.00236882726557585
+        },
+        {
+            "feature": "month_jan",
+            "importance": 0.0008207708398512208
+        },
+        {
+            "feature": "rain",
+            "importance": 0.0006990290392886617
+        },
+        {
+            "feature": "month_nov",
+            "importance": 0.0004130741976683154
+        }
+    ],
+    "tuning_history": {
+        "Random Forest": [
+            {
+                "rank": 1,
+                "params": "{'bootstrap': False, 'max_depth': 30, 'n_estimators': 1000}",
+                "description": "Config C: The Brute Force",
+                "mean_test_score": 0.9582729468599034
+            },
+            {
+                "rank": 2,
+                "params": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_split': 2, 'n_estimators': 100}",
+                "description": "Config A: The Balanced Generalist",
+                "mean_test_score": 0.9493709742351047
+            },
+            {
+                "rank": 3,
+                "params": "{'max_depth': 15, 'max_features': 'log2', 'min_samples_leaf': 4, 'n_estimators': 300}",
+                "description": "Config B: The Anti-Overfitter",
+                "mean_test_score": 0.9280797101449275
+            }
+        ],
+        "Neural Network": [
+            {
+                "rank": 1,
+                "params": "{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (256, 128, 64), 'solver': 'adam'}",
+                "description": "Config B: The Deep Learner",
+                "mean_test_score": 0.786634460547504
+            },
+            {
+                "rank": 2,
+                "params": "{'activation': 'relu', 'hidden_layer_sizes': (100, 50), 'learning_rate_init': 0.001, 'solver': 'adam'}",
+                "description": "Config A: The Modern Standard",
+                "mean_test_score": 0.6789351851851851
+            },
+            {
+                "rank": 3,
+                "params": "{'activation': 'tanh', 'hidden_layer_sizes': (50,), 'learning_rate': 'adaptive', 'solver': 'sgd'}",
+                "description": "Config C: The Careful Student",
+                "mean_test_score": 0.561634460547504
+            }
+        ],
+        "SVM": [
+            {
+                "rank": 1,
+                "params": "{'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf'}",
+                "description": "Config A: The Smooth Operator",
+                "mean_test_score": 0.8840579710144926
+            },
+            {
+                "rank": 2,
+                "params": "{'C': 1000.0, 'gamma': 0.1, 'kernel': 'rbf'}",
+                "description": "Config B: The Hard Liner",
+                "mean_test_score": 0.8712359098228664
+            },
+            {
+                "rank": 3,
+                "params": "{'C': 0.1, 'kernel': 'linear'}",
+                "description": "Config C: The Linear Separator",
+                "mean_test_score": 0.7176831723027375
+            }
+        ]
+    },
+    "variable_metadata": [
+        {
+            "name": "area",
+            "type": "Categorical (Binary)",
+            "role": "Target",
+            "preprocessing": "Mapped T/F -> 1/0 (Binary Encoding)"
+        },
+        {
+            "name": "X",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "Y",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "FFMC",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "DMC",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "DC",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "ISI",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "temp",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "RH",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "wind",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "rain",
+            "type": "Numeric",
+            "role": "Feature",
+            "preprocessing": "StandardScaler (Z-Score Normalization)"
+        },
+        {
+            "name": "month",
+            "type": "Categorical",
+            "role": "Feature",
+            "preprocessing": "OneHotEncoder (Binary Vectors)"
+        },
+        {
+            "name": "day",
+            "type": "Categorical",
+            "role": "Feature",
+            "preprocessing": "OneHotEncoder (Binary Vectors)"
+        }
+    ]
+}
